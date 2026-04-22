@@ -1,0 +1,16 @@
+node_modules
+.DS_Store
+
+# env
+.env
+.env.*
+!.env.example
+
+# frontend
+frontend/dist
+frontend/.vite
+
+# backend
+backend/coverage
+backend/.cache
+
